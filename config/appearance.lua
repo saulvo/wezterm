@@ -1,3 +1,4 @@
+local platform = require('utils.platform')
 local gpu_adapters = require('utils.gpu-adapter')
 local backdrops = require('utils.backdrops')
 local colors = require('colors.custom')
@@ -37,7 +38,7 @@ return {
    switch_to_last_active_tab_when_closing_tab = true,
 
    -- window
-   window_decorations = 'NONE',
+    window_decorations = platform.is_linux and 'NONE' or 'RESIZE',
    window_padding = {
       left = 0,
       right = 0,
