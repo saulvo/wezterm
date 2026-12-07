@@ -38,7 +38,7 @@ return {
    switch_to_last_active_tab_when_closing_tab = true,
 
    -- window
-    window_decorations = platform.is_linux and 'NONE' or 'RESIZE',
+   window_decorations = platform.is_linux and 'NONE' or 'TITLE | RESIZE',
    window_padding = {
       left = 0,
       right = 0,
@@ -52,6 +52,7 @@ return {
       -- font = fonts.font,
       -- font_size = fonts.font_size,
    },
+   macos_window_background_blur = 40,
    -- inactive_pane_hsb = {
    --    saturation = 0.9,
    --    brightness = 0.65,
