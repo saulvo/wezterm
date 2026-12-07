@@ -1,13 +1,9 @@
 local wezterm = require('wezterm')
 
-local font_family = 'Cascadia Code PL'
-local font_size = 13
+local font_size = 10
 
 return {
-   font = wezterm.font({
-      family = font_family,
-      weight = 'Medium',
-   }),
+   font = wezterm.font('CaskaydiaCove Nerd Font Mono'),
    font_size = font_size,
 
    --ref: https://wezfurlong.org/wezterm/config/lua/config/freetype_pcf_long_family_names.html#why-doesnt-wezterm-use-the-distro-freetype-or-match-its-configuration
