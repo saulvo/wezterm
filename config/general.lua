@@ -7,6 +7,9 @@ return {
 
    scrollback_lines = 20000,
 
+   -- kitty graphics protocol, used by snacks.image in Neovim
+   enable_kitty_graphics = true,
+
    hyperlink_rules = {
       -- Matches: a URL in parens: (URL)
       {
@@ -41,6 +44,12 @@ return {
       {
          regex = '\\b\\w+@[\\w-]+(\\.[\\w-]+)+\\b',
          format = 'mailto:$0',
+      },
+      -- absolute path to an image or html file (e.g. Claude's screenshots): Ctrl-click opens it
+      {
+         regex = '(/[\\w.\\-/]+\\.(?:png|jpe?g|gif|webp|html))\\b',
+         format = 'file://$1',
+         highlight = 1,
       },
    },
 }

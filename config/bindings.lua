@@ -251,6 +251,19 @@ local mouse_bindings = {
       mods = 'CTRL',
       action = act.OpenLinkAtMouseCursor,
    },
+   -- same, inside apps that grab the mouse (Claude Code, vim...)
+   {
+      event = { Down = { streak = 1, button = 'Left' } },
+      mods = 'CTRL',
+      mouse_reporting = true,
+      action = act.Nop,
+   },
+   {
+      event = { Up = { streak = 1, button = 'Left' } },
+      mods = 'CTRL',
+      mouse_reporting = true,
+      action = act.OpenLinkAtMouseCursor,
+   },
 }
 
 return {
